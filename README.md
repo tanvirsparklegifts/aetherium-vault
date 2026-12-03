@@ -1,5 +1,13 @@
 # Aetherium Vault
 
+<p align="center">
+  <img src="https://tanvirsparklegifts.github.io/assets/aetherium-vault-logo.svg" alt="Aetherium Vault logo" width="150">
+</p>
+
+<p align="center">
+  <a href="https://tanvirsparklegifts.github.io/">EliteAxis Global portfolio</a> · <a href="https://github.com/tanvirsparklegifts">GitHub profile</a>
+</p>
+
 **Browser Cryptography Prototype — PBKDF2 + AES-256-GCM**
 
 [![Browser tests](https://github.com/tanvirsparklegifts/aetherium-vault/actions/workflows/browser-tests.yml/badge.svg)](https://github.com/tanvirsparklegifts/aetherium-vault/actions/workflows/browser-tests.yml)
